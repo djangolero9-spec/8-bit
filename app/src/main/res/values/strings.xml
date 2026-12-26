@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">BitBoy Launcher</string>
+    <string name="tab_home">INICIO</string>
+    <string name="tab_apps">APPS</string>
+    <string name="tab_widgets">WIDGETS</string>
+    <string name="tab_settings">AJUSTES</string>
+    <string name="search_apps_hint">Buscar app...</string>
+    <string name="empty_search_title">SIN RESULTADOS</string>
+    <string name="empty_search_desc">Ninguna app visible coincide con tu búsqueda.</string>
+    <string name="empty_shortcuts_title">ESCRITORIO LIBRE</string>
+    <string name="empty_shortcuts_desc">Mantén pulsada una app en el cajón para fijarla aquí.</string>
+    <string name="default_launcher_title">Usar como launcher</string>
+    <string name="default_launcher_desc">Define BitBoy Launcher como tu pantalla de inicio en Android.</string>
+    <string name="default_launcher_active">Launcher predeterminado activo</string>
+    <string name="transparency_badge">100% VISIBLE · SIN APPS OCULTAS</string>
+    <string name="battery_saver_label">AHORRO</string>
+    <string name="quick_note_default">¡MODO 8 BITS ACTIVO! PULSA PARA EDITAR NOTA...</string>
+</resources>

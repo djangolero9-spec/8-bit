@@ -1,0 +1,6 @@
+{
+  "name": "BitBoy Launcher",
+  "description": "Launcher retro de 8 bits con conversión real de iconos a pixel art 16x16 Bayer, temas Game Boy y CRT, audio chiptune, ahorro de batería y widgets propios más soporte Android.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
